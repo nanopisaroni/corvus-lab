@@ -1,5 +1,5 @@
 window.METRICS = {
- "generated_at": "2026-12-30T18:01:07.921513+00:00",
+ "generated_at": "2026-12-31T00:01:12.483356+00:00",
  "sites": [
   {
    "id": "corvus-lab",
@@ -9,7 +9,7 @@ window.METRICS = {
    "kpi": "Landing del Lab",
    "up": true,
    "status": 200,
-   "latency_ms": 312,
+   "latency_ms": 110,
    "size_kb": 13.6,
    "metrics": {}
   },
@@ -21,7 +21,7 @@ window.METRICS = {
    "kpi": "proyectos RIGI",
    "up": true,
    "status": 200,
-   "latency_ms": 112,
+   "latency_ms": 116,
    "size_kb": 32.5,
    "metrics": {
     "proyectos": 35,
@@ -30,13 +30,13 @@ window.METRICS = {
     "empleos": 157115,
     "aprobados": 19,
     "statuses": {
-     "aprobado": 18,
-     "construccion": 2,
      "desarrollo": 9,
+     "anunciado": 1,
      "operativo": 1,
-     "exploracion": 1,
+     "construccion": 2,
      "ampliacion": 3,
-     "anunciado": 1
+     "exploracion": 1,
+     "aprobado": 18
     }
    }
   },
@@ -48,7 +48,7 @@ window.METRICS = {
    "kpi": "indicadores",
    "up": true,
    "status": 200,
-   "latency_ms": 440,
+   "latency_ms": 255,
    "size_kb": 34.2,
    "metrics": {
     "indicadores": 50,
@@ -63,7 +63,7 @@ window.METRICS = {
    "kpi": "firmas",
    "up": true,
    "status": 200,
-   "latency_ms": 189,
+   "latency_ms": 152,
    "size_kb": 28.3,
    "metrics": {
     "firmas": 3
@@ -77,7 +77,7 @@ window.METRICS = {
    "kpi": "cuentos",
    "up": true,
    "status": 200,
-   "latency_ms": 116,
+   "latency_ms": 110,
    "size_kb": 45.8,
    "metrics": {
     "cuentos_total": 30,
@@ -92,7 +92,7 @@ window.METRICS = {
    "kpi": "libros",
    "up": true,
    "status": 200,
-   "latency_ms": 140,
+   "latency_ms": 92,
    "size_kb": 128.7,
    "metrics": {
     "libros": 120,
@@ -108,7 +108,7 @@ window.METRICS = {
    "kpi": "productos",
    "up": true,
    "status": 200,
-   "latency_ms": 328,
+   "latency_ms": 126,
    "size_kb": 80.0,
    "metrics": {
     "productos": 640
@@ -122,7 +122,7 @@ window.METRICS = {
    "kpi": "sitio",
    "up": true,
    "status": 200,
-   "latency_ms": 348,
+   "latency_ms": 366,
    "size_kb": 19.7,
    "metrics": {}
   },
@@ -134,7 +134,7 @@ window.METRICS = {
    "kpi": "portcos",
    "up": true,
    "status": 200,
-   "latency_ms": 102,
+   "latency_ms": 259,
    "size_kb": 25.4,
    "metrics": {
     "portcos": 25
@@ -148,7 +148,7 @@ window.METRICS = {
    "kpi": "sitio",
    "up": true,
    "status": 200,
-   "latency_ms": 129,
+   "latency_ms": 295,
    "size_kb": 19.9,
    "metrics": {}
   },
@@ -160,7 +160,7 @@ window.METRICS = {
    "kpi": "ofertas",
    "up": true,
    "status": 200,
-   "latency_ms": 226,
+   "latency_ms": 111,
    "size_kb": 38.8,
    "metrics": {
     "ofertas": 312
@@ -174,7 +174,7 @@ window.METRICS = {
    "kpi": "sitio",
    "up": true,
    "status": 200,
-   "latency_ms": 255,
+   "latency_ms": 104,
    "size_kb": 3.3,
    "metrics": {}
   }
